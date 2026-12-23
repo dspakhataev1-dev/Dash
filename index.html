@@ -169,7 +169,8 @@ aside{--nav-bg:#fff;--nav-text:#344a67;--nav-hover:#f2f5fa;--nav-current:#e7f0ff
 .steps button:hover{background:#428aff12}
 .steps button+button{border-left:1px solid var(--line)}
 .steps button+button:before{content:'›';position:absolute;top:30%;left:-9px;color:var(--ac);font-size:23px;background:white;border-radius:20px;line-height:20px;width:18px;text-align:center}
-.dark .steps button:before{background:#19263c}
+.dark .steps button,.dark .steps button:before{background:var(--panel);border-color:var(--line)}
+.dark .steps button:hover,.dark .steps button:focus-visible{background:var(--raised)}
 .steps b{font-size:25px}.steps strong{color:var(--ac);font-size:13px}
 .m37 .numberline b{font-size:clamp(17px,1.5vw,25px)}.m37 .trendline{display:none}
 .m34 .numberline b{font-size:clamp(18px,1.8vw,28px)}
